@@ -11,6 +11,10 @@ step "approve-production-deployment" {
     }
 }
 
+slot "new-slot" {
+    name = "New slot"
+}
+
 step "send-slack-notification" {
     name = "Send Slack Notification"
     properties = {
