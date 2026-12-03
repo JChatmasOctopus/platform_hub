@@ -48,6 +48,7 @@ step "verify-configuration" {
                   Fail-Step "Octopus Server Uri is required."
                 }
                 
+                
                 if ([string]::IsNullOrWhiteSpace($OctopusParameters["Template.Octopus.AuthenticateWithOIDC.OidcAccount"])) {
                   Fail-Step "OIDC Account is required."
                 }
